@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ዳጊ ሞዴሊንግ እና ቦዲ ቢውልዲንግ | Dagi Modeling & Body Building</title>
+<meta name="description" content="የሞዴሊንግ እና የቦዲ ቢውልዲንግ ስልጠናዎች፣ ላይቭ ስልጠናዎች እና የግል ኮቺንግ — በአሰልጣኝ ዳጊ።">
+<meta name="theme-color" content="#0B0B10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0B0B10;--acc:#D2B157;--fd:'Oswald','Noto Sans Ethiopic',Impact,sans-serif;--fb:'Inter','Noto Sans Ethiopic',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:#fff;font-family:var(--fb);font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+[hidden]{display:none!important}
+/* themes: black 50 / red 30 / gold 20 */
+.t-black,.t-low{--fg:#fff;--mut:#c4c4cf;--acc:#D2B157;--btn:#D2B157;--btnfg:#0B0B10;--chip:#1e1e27}
+.t-black{--bg:#0B0B10;--card:#16161e;--line:#2a2a35}
+.t-low{--bg:#15151c;--card:#1e1e28;--line:#303040}
+section,header.hd,footer{background:var(--bg);color:var(--fg)}
+.wrap{max-width:1200px;margin:auto;padding:0 22px}
+.sec{padding:84px 0}
+.eyebrow{font:600 12px var(--fd);letter-spacing:.22em;text-transform:uppercase;color:var(--acc);display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+h1,h2,h3,h4{font-family:var(--fd);font-weight:700;line-height:1.25;margin:0}
+h2{font-size:clamp(28px,4vw,46px);margin:12px 0 14px;text-transform:uppercase;letter-spacing:.01em}
+.lead{color:var(--mut);max-width:620px;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--btn);color:var(--btnfg);border:2px solid var(--btn);border-radius:8px;padding:13px 24px;font:600 14px var(--fd);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.btn.line{background:transparent;color:var(--fg);border-color:var(--fg)}
+.btn.line:hover{background:var(--fg);color:var(--bg)}
+.btn.sm{padding:9px 16px;font-size:12px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+/* header */
+header.hd{position:sticky;top:0;z-index:50;border-bottom:1px solid #2a2a35}
+.hrow{display:flex;align-items:center;gap:22px;height:76px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}.logo img{display:block;width:54px;height:54px;object-fit:contain;border-radius:8px;margin-right:10px}.logo{flex-direction:row;align-items:center}.logo small{display:block}
+.logo b{font:700 30px var(--fd);letter-spacing:.14em;color:#fff}.logo b i{font-style:normal;color:var(--acc)}
+.logo small{font:500 9px var(--fd);letter-spacing:.34em;color:#b9b9c4;margin-top:4px}
+nav.mn{margin-left:auto;display:flex;gap:4px;align-items:center}
+nav.mn a{padding:8px 12px;text-decoration:none;color:#d7d7e0;font-size:13px;font-weight:600;border-radius:4px}
+nav.mn a:hover{color:var(--acc)}nav.mn a.btn,nav.mn a.btn:hover{color:var(--btnfg)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid #3a3a47;border-radius:6px;width:44px;height:44px;font-size:22px;color:#fff}
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 76px);min-height:min(820px,calc(100vh - 76px));display:flex;align-items:center;overflow:hidden;padding:0}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,16,.58) 0%,rgba(11,11,16,.22) 42%,rgba(11,11,16,0) 100%),linear-gradient(0deg,rgba(11,11,16,.5),transparent 32%)}
+.hero .wrap{position:relative;z-index:2;max-width:none;width:100%;margin:0;padding:70px clamp(22px,5vw,84px) 90px}.hero h1,.hero .lead,.hero .eyebrow,.hmeta{text-shadow:0 2px 18px rgba(0,0,0,.55)}.hero .lead{max-width:560px}
+.hero h1{font-size:clamp(40px,6.4vw,84px);text-transform:uppercase;letter-spacing:.005em;line-height:1.12;margin:16px 0 18px;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero .lead{font-size:17px;color:#d9d9e2}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.vctl{position:absolute;right:22px;bottom:22px;z-index:3;background:#0b0b10aa;border:1px solid #ffffff55;border-radius:50%;width:44px;height:44px;color:#fff;font-size:15px}
+.hmeta{display:flex;gap:26px;flex-wrap:wrap;margin-top:42px;font:600 12px var(--fd);letter-spacing:.14em;text-transform:uppercase;color:#d9d9e2}
+.hmeta span:before{content:"●";color:var(--acc);margin-right:8px;font-size:9px}
+/* strip */
+.strip{color:var(--acc);padding:18px 0;overflow:hidden;white-space:nowrap}
+.strip div{display:inline-flex;gap:46px;animation:mq 30s linear infinite;font:700 20px var(--fd);letter-spacing:.14em;text-transform:uppercase}
+.strip span:after{content:"✦";margin-left:46px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* tracks */
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.track{position:relative;border-radius:16px;overflow:hidden;min-height:480px;display:flex;align-items:flex-end;background:#000;border:1px solid var(--line)}
+.track img,.track video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.track:hover img,.track:hover video{transform:scale(1.05)}
+.track:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,11,16,.95),rgba(11,11,16,.1) 65%)}
+.track .in{position:relative;z-index:2;padding:30px;color:#fff}
+.track h3{font-size:34px;text-transform:uppercase}.track p{color:#e0e0e8;margin:8px 0 16px;max-width:430px}
+.track ul{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:8px}
+.track li{border:1px solid #ffffff66;border-radius:30px;padding:3px 12px;font-size:12px;font-weight:600}
+.track .btn{background:var(--acc);border-color:var(--acc);color:#0B0B10}
+/* courses */
+.ctabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.chip{background:var(--chip);border:1px solid var(--line);color:var(--fg);border-radius:30px;padding:9px 18px;font:600 13px var(--fd);letter-spacing:.08em;text-transform:uppercase}
+.chip.on,.chip:hover{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.course{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.course:hover{transform:translateY(-5px);border-color:var(--acc)}
+.cimg{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,#1e1e27,#0B0B10);overflow:hidden}
+.cimg img,.cimg video{width:100%;height:100%;object-fit:cover;transition:.5s}.course:hover .cimg img{transform:scale(1.06)}
+.cimg:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.5),transparent 55%)}
+.play{position:absolute;z-index:2;left:14px;bottom:14px;display:flex;align-items:center;gap:8px;background:#fff;color:#0B0B10;border:0;border-radius:30px;padding:7px 14px 7px 8px;font:600 12px var(--fd);letter-spacing:.08em;text-transform:uppercase}
+.play i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#0B0B10;display:grid;place-items:center;font-size:11px;padding-left:2px}
+.lvl{position:absolute;z-index:2;right:12px;top:12px;background:var(--acc);color:#0B0B10;border-radius:4px;padding:3px 9px;font:700 11px var(--fd);letter-spacing:.1em;text-transform:uppercase}
+.cbody{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cbody h3{font-size:19px;text-transform:none;letter-spacing:0}
+.cbody p{margin:0;color:var(--mut);font-size:13.5px}
+.cmeta{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);font-weight:600}
+.cfoot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.price{font:700 22px var(--fd);color:var(--acc)}.price small{display:block;font:500 10px var(--fb);color:var(--mut);letter-spacing:.05em}
+.cur{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.cur>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 20px}
+.cur h4{font-size:15px;text-transform:uppercase;letter-spacing:.12em;color:var(--acc);padding:14px 0 4px}
+details{border-bottom:1px solid var(--line);padding:13px 0}details:last-child{border:0}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--acc);font:700 20px var(--fd);line-height:1}
+details[open] summary:after{content:"−"}details p{margin:8px 0 0;color:var(--mut);font-size:13.5px}
+/* live */
+.liveb{display:grid;grid-template-columns:1fr 1.4fr;gap:30px;align-items:start}
+.next{border:2px solid var(--acc);border-radius:16px;padding:26px;background:var(--card)}
+.next small{font:600 11px var(--fd);letter-spacing:.2em;text-transform:uppercase}
+.next h3{font-size:26px;margin:8px 0 4px;text-transform:uppercase}
+.cd{display:flex;gap:8px;margin:18px 0}
+.cd div{background:#0B0B10;color:#fff;border-radius:6px;padding:10px 4px;min-width:64px;text-align:center}.cd b{display:block;font:700 28px var(--fd);line-height:1.1}.cd span{font-size:10px;letter-spacing:.14em;color:#b9b9c4;text-transform:uppercase}
+.sched{display:grid;gap:10px}
+.sess{display:grid;grid-template-columns:78px 1fr auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.sess .d{text-align:center;border-right:1px solid var(--line);padding-right:12px}.sess .d b{display:block;font:700 22px var(--fd);line-height:1}.sess .d span{font-size:11px;letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
+.sess h4{font-size:16px;text-transform:none}.sess p{margin:2px 0 0;font-size:12.5px;color:var(--mut)}
+.tag{display:inline-block;border-radius:3px;padding:1px 8px;font:700 10px var(--fd);letter-spacing:.1em;text-transform:uppercase;margin-right:8px;vertical-align:1px}
+.tag.bb{background:var(--acc);color:#0B0B10}.tag.md{background:#fff;color:#0B0B10}
+/* coach */
+.coach{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.cph{position:relative;aspect-ratio:11/16;border-radius:16px;overflow:hidden;background:#15151c;border:1px solid var(--line)}
+.cph iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2;background:transparent}.cph .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--mut);font:600 14px var(--fd);letter-spacing:.14em;text-transform:uppercase;padding:20px}
+.cph .note{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;background:#0B0B10dd;border:1px dashed var(--acc);border-radius:6px;padding:10px 12px;font-size:12px;color:#fff}
+.pill{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.pill span{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 14px;font-weight:600;font-size:13px}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.step b{display:block;font:700 44px var(--fd);color:var(--acc);line-height:1;margin-bottom:10px}
+.step h4{font-size:17px;text-transform:uppercase;margin-bottom:6px}.step p{margin:0;color:var(--mut);font-size:13.5px}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.fit>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}.fit h4{text-transform:uppercase;letter-spacing:.1em;font-size:15px;margin-bottom:10px;color:var(--acc)}
+.fit ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px}.fit li:before{content:"✓";color:var(--acc);font-weight:800;margin-right:10px}.fit .no li:before{content:"✕"}
+/* results gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px}
+.gal figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#15151c;border:1px solid var(--line)}
+.gal figure:nth-child(1){grid-row:span 2}.gal figure:nth-child(4){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:.5s}.gal figure:hover img{transform:scale(1.06)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(0deg,rgba(0,0,0,.8),transparent);font:600 12px var(--fd);letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.gnote{margin-top:16px;font-size:12.5px;color:var(--mut)}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 22px;display:flex;flex-direction:column;gap:12px;position:relative}
+.plan.hot{border:2px solid var(--acc);background:#22222d}
+.plan .badge{position:absolute;top:-13px;left:22px;background:var(--acc);color:#0B0B10;border-radius:4px;padding:3px 12px;font:700 11px var(--fd);letter-spacing:.14em;text-transform:uppercase}
+.plan h3{font-size:20px;text-transform:uppercase;letter-spacing:.06em}.plan .p{font:700 34px var(--fd);color:var(--acc);line-height:1.1}.plan .p small{font:500 12px var(--fb);color:var(--mut)}
+.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:13.5px;color:var(--mut);flex:1}.plan li:before{content:"✓ ";color:var(--acc);font-weight:800}
+.sample{font-size:12px;color:var(--mut);margin-top:18px}
+/* voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.voice{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.voice q{display:block;quotes:none;font-size:15px;line-height:1.8;margin-bottom:14px}.voice b{font:600 13px var(--fd);letter-spacing:.1em;text-transform:uppercase}.voice small{display:block;color:var(--mut);margin-top:2px}
+.stars{color:var(--acc);letter-spacing:3px;margin-bottom:8px}
+/* faq & apply */
+.faq{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;gap:14px}
+.form label{font:600 12px var(--fd);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.form input,.form select,.form textarea{width:100%;margin-top:6px;background:#0B0B10;border:1px solid #3a3a47;border-radius:6px;padding:12px;color:#fff;outline:none;font-family:var(--fb);letter-spacing:0;text-transform:none}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--acc)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fnote{font-size:12px;color:var(--mut);margin:0}
+/* footer */
+footer{padding:56px 0 30px;border-top:1px solid #2a2a35}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:30px}
+footer h5{font:600 12px var(--fd);letter-spacing:.2em;text-transform:uppercase;margin:0 0 12px;color:var(--acc)}
+footer a,footer span.x{display:block;color:#b9b9c4;text-decoration:none;font-size:13.5px;margin-top:8px}footer a:hover{color:#fff}
+.copy{margin-top:34px;padding-top:20px;border-top:1px solid #2a2a35;color:#9a9aa8;font-size:12px;line-height:1.8}
+/* modal & misc */
+.modal{position:fixed;inset:0;background:#000d;z-index:100;display:none;place-items:center;padding:16px}.modal.show{display:grid}
+.mbox{width:min(900px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;background:#0B0B10;border:1px solid #2a2a35;border-radius:18px;padding:18px;position:relative;color:#fff}
+.mbox.sm{width:min(480px,100%);padding:26px}.mbox video{display:block;width:100%;height:min(68dvh,680px);max-height:calc(100dvh - 150px);object-fit:contain;aspect-ratio:16/9;border-radius:12px;background:#000}
+.mx{position:absolute;right:12px;top:12px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:#fff;color:#0B0B10;font-size:20px;line-height:1}
+.mbox h3{font-size:20px;margin:0 40px 12px 0;text-transform:none;letter-spacing:0}
+.mbox .form{border:0;padding:0;background:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:#fff;color:#0B0B10;padding:12px 20px;border-radius:6px;font-weight:600;font-size:13px;transition:.25s;z-index:200;pointer-events:none;max-width:92vw;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
+.sticky{display:none}
+.rv{opacity:0;transform:translateY(20px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.strip div{animation:none}.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:1000px){.cgrid{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr 1fr}.how{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}.gal figure:nth-child(4){grid-column:span 1}.liveb,.coach,.faq,.cur,.fit{grid-template-columns:1fr}.voices{grid-template-columns:1fr}.fg{grid-template-columns:1fr 1fr}.coach .cph{max-width:420px}}
+@media(max-width:760px){.sec{padding:60px 0}.burger{display:block}nav.mn{display:none;position:absolute;left:0;right:0;top:76px;background:#0B0B10;flex-direction:column;align-items:stretch;padding:12px 22px 20px;border-bottom:1px solid #2a2a35}nav.mn.open{display:flex}nav.mn a{padding:13px 4px;border-bottom:1px solid #1e1e27;font-size:15px}
+.hero{min-height:640px}.tracks{grid-template-columns:1fr}.track{min-height:400px}.cgrid,.plans,.how,.g2{grid-template-columns:1fr}.gal{grid-auto-rows:170px}.sess{grid-template-columns:64px 1fr}.sess .btn{grid-column:1/-1}.cd div{min-width:56px}.fg{grid-template-columns:1fr}
+.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0B0B10;border-top:1px solid #2a2a35;padding:10px 14px;gap:10px}.sticky .btn{flex:1;padding:12px 10px}body{padding-bottom:70px}.toast{bottom:84px}}
+</style>
+</head>
+<body>
+
+<header class="hd t-black"><div class="wrap hrow">
+  <a class="logo" href="#top" aria-label="Dagi Modeling and Body Building"><img src="/icons/icon-512.png" alt="DAGI logo"><span><b>DAG<i>I</i></b><small>MODELING &amp; BODY BUILDING</small></span></a>
+  <button class="burger" id="burger" aria-label="ሜኑ" aria-expanded="false">☰</button>
+  <nav class="mn" id="mn"><a href="#tracks">ዘርፎች</a><a href="#courses">ስልጠናዎች</a><a href="#live">ላይቭ</a><a href="#coach">አሰልጣኙ</a><a href="#pricing">ዋጋ</a><a href="#faq">ጥያቄዎች</a><a class="btn sm" href="#apply" style="margin-left:8px">ያመልክቱ</a><a class="btn sm" href="/login" style="margin-left:8px">ተማሪ መግቢያ</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero t-black" id="hero">
+  <img class="poster" src="https://images.pexels.com/videos/9511845/pexels-photo-9511845.jpeg?auto=compress&w=1600" alt="" onerror="this.remove()">
+  <video id="heroVid" autoplay muted loop playsinline preload="metadata" poster="https://images.pexels.com/videos/9511845/pexels-photo-9511845.jpeg?auto=compress&w=1600"></video>
+  <button class="vctl" id="vctl" aria-label="ቪዲዮ አቁም / ቀጥል">❚❚</button>
+  <div class="wrap">
+    <span class="eyebrow">Dagi · Modeling &amp; Body Building</span>
+    <h1>ራስዎን ያሳዩ።<br><em>ሰውነትዎን ይቅረጹ።</em></h1>
+    <p class="lead">የሞዴሊንግ እና የቦዲ ቢውልዲንግ ስልጠናዎች፣ ላይቭ ስልጠናዎች እና የግል ኮቺንግ — ከአሰልጣኝ ዳጊ ጋር በአንድ ቦታ።</p>
+    <div class="cta"><a class="btn" href="#apply">ለስልጠና ያመልክቱ</a><a class="btn line" href="#courses">ስልጠናዎችን ይመልከቱ</a></div>
+    <div class="hmeta"><span>ኦንላይን ስልጠናዎች</span><span>ላይቭ ክፍለ ጊዜዎች</span><span>የግል ኮቺንግ</span></div>
+  </div>
+</section>
+
+<section class="strip t-low" aria-hidden="true"><div><span>Modeling</span><span>Body Building</span><span>Runway</span><span>Posing</span><span>Live Training</span><span>Nutrition</span><span>Portfolio</span><span>Online Courses</span><span>Modeling</span><span>Body Building</span><span>Runway</span><span>Posing</span><span>Live Training</span><span>Nutrition</span><span>Portfolio</span><span>Online Courses</span></div></section>
+
+<section class="sec t-black" id="tracks"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">ሁለት ዘርፎች · አንድ አሰልጣኝ</span><h2>የእርስዎን መንገድ ይምረጡ</h2></div><p class="lead">ጥንካሬን መገንባት ይፈልጋሉ ወይስ በካሜራ እና በመድረክ ላይ ብቃትዎን ማሳየት? ሁለቱንም እዚህ ይማራሉ።</p></div>
+  <div class="tracks">
+    <article class="track rv"><img src="https://images.unsplash.com/photo-1620122303020-87ec826cf70d?auto=format&fit=crop&w=1200&q=80" alt="የሞዴሊንግ ጥቁርና ነጭ ፎቶ" onerror="this.remove()"><div class="in"><h3>ሞዴሊንግ</h3><p>ራንዌይ ዎክ፣ ፖዚንግ፣ ፖርትፎሊዮ እና በካሜራ ፊት የመተማመን ስልጠና።</p><ul><li>ራንዌይ</li><li>ፖዚንግ</li><li>ፖርትፎሊዮ</li><li>በራስ መተማመን</li></ul><a class="btn" href="#courses" data-track="md">የሞዴሊንግ ስልጠናዎች</a></div></article>
+    <article class="track rv"><img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1200&q=80" alt="በጂም ውስጥ ባርቤል የሚያነሳ ሰው" onerror="this.remove()"><div class="in"><h3>ቦዲ ቢውልዲንግ</h3><p>የጡንቻ ግንባታ፣ የአመጋገብ እቅድ እና የውድድር ዝግጅት — ከጀማሪ እስከ ተወዳዳሪ።</p><ul><li>ጥንካሬ</li><li>ሃይፐርትሮፊ</li><li>አመጋገብ</li><li>ፖዚንግ</li></ul><a class="btn" href="#courses" data-track="bb">የBB ስልጠናዎች</a></div></article>
+  </div>
+</div></section>
+
+<section class="sec t-low" id="courses"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">ኦንላይን ስልጠናዎች</span><h2>ስልጠናዎች</h2></div><p class="lead">በራስዎ ፍጥነት ይማሩ። እያንዳንዱ ስልጠና ነፃ ቅድመ እይታ አለው — ከመግዛትዎ በፊት ይመልከቱ።</p></div>
+  <div class="ctabs rv" id="ctabs"><button class="chip on" data-f="all">ሁሉም</button><button class="chip" data-f="md">ሞዴሊንግ</button><button class="chip" data-f="bb">ቦዲ ቢውልዲንግ</button></div>
+  <div class="cgrid" id="cgrid"></div>
+  <div class="cur rv">
+    <div><h4>ሞዴሊንግ — ምን ይማራሉ</h4>
+      <details open><summary>ሞጁል 1 · አቋም እና በራስ መተማመን</summary><p>የሰውነት አቀማመጥ፣ አተነፋፈስ እና በመድረክ ላይ የመተማመን ልምምድ።</p></details>
+      <details><summary>ሞጁል 2 · ራንዌይ ዎክ</summary><p>የእርምጃ ቴክኒክ፣ መዞር፣ ፍጥነት እና ሪትም።</p></details>
+      <details><summary>ሞጁል 3 · ፖዚንግ እና ካሜራ</summary><p>የፊት እና የሰውነት አቀማመጥ፣ ለፎቶ እና ለቪዲዮ።</p></details>
+      <details><summary>ሞጁል 4 · ፖርትፎሊዮ እና ቢዝነስ</summary><p>ፎቶ ሺፕ ዝግጅት፣ ፖርትፎሊዮ አሰራር፣ ኤጀንሲ እና ስራ ማግኘት።</p></details></div>
+    <div><h4>ቦዲ ቢውልዲንግ — ምን ይማራሉ</h4>
+      <details open><summary>ሞጁል 1 · መሠረታዊ ነገሮች</summary><p>የሰውነት አካል፣ የስልጠና መርሆች፣ ትክክለኛ አቋም (form) እና ጉዳትን መከላከል።</p></details>
+      <details><summary>ሞጁል 2 · የስልጠና ፕሮግራም</summary><p>የሳምንት እቅድ፣ ሴት/ወንድ ስፕሊት፣ ፕሮግረሲቭ ኦቨርሎድ።</p></details>
+      <details><summary>ሞጁል 3 · አመጋገብ</summary><p>ካሎሪ እና ማክሮ፣ በኢትዮጵያ ምግቦች የሚሆን የምግብ እቅድ።</p></details>
+      <details><summary>ሞጁል 4 · ፖዚንግ እና ውድድር</summary><p>የፖዚንግ ልምምድ፣ የመድረክ ዝግጅት እና ማገገም።</p></details></div>
+  </div>
+</div></section>
+
+<section class="sec t-black" id="live"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">ላይቭ ስልጠና</span><h2>ቀጥታ ክፍለ ጊዜዎች</h2></div><p class="lead">ከዳጊ ጋር በቀጥታ ይሰሩ፤ ጥያቄ ይጠይቁ፣ ማስተካከያ ያግኙ። ሰዓቶች በኢትዮጵያ ሰዓት (EAT) ናቸው።</p></div>
+  <div class="liveb">
+    <div class="next rv"><small>ቀጣዩ ላይቭ ክፍለ ጊዜ</small><h3 id="nxTitle">—</h3><div id="nxWhen" style="font-size:13px"></div>
+      <div class="cd" id="cd"><div><b id="cdD">00</b><span>ቀን</span></div><div><b id="cdH">00</b><span>ሰዓት</span></div><div><b id="cdM">00</b><span>ደቂቃ</span></div><div><b id="cdS">00</b><span>ሰከንድ</span></div></div>
+      <button class="btn" id="nxBook" style="width:100%">ቦታ ይያዙ</button></div>
+    <div><div class="ctabs"><button class="chip on" data-lf="all">ሁሉም</button><button class="chip" data-lf="md">ሞዴሊንግ</button><button class="chip" data-lf="bb">ቦዲ ቢውልዲንግ</button></div><div class="sched" id="sched"></div></div>
+  </div>
+</div></section>
+
+<section class="sec t-low" id="coach"><div class="wrap">
+  <div class="coach">
+    <div class="cph rv"><img src="/media/coach-dagi.jpg" alt="አሰልጣኝ ዳጊ" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top"></div>
+    <div class="rv"><span class="eyebrow">አሰልጣኙ</span><h2>ስለ ዳጊ</h2>
+      <p class="lead" style="max-width:none">ዳጊ በሞዴሊንግ እና በቦዲ ቢውልዲንግ ዘርፎች ተማሪዎችን የሚያሰለጥን አሰልጣኝ ነው። ስልጠናው ትክክለኛ ቴክኒክን፣ ዲሲፕሊንን እና በራስ መተማመንን ያጣምራል። <em style="color:var(--acc);font-style:normal">(የአሰልጣኙ እውነተኛ ታሪክ፣ ልምድ እና ሰርተፍኬቶች በመጨረሻው ስራ ይተካሉ።)</em></p>
+      <div class="pill"><span>👗 ሞዴሊንግ ስልጠና</span><span>🏋️ ቦዲ ቢውልዲንግ ኮቺንግ</span><span>🥗 አመጋገብ መመሪያ</span><span>📹 ላይቭ እና ኦንላይን</span></div>
+      <div class="how">
+        <div class="step"><b>01</b><h4>ያመልክቱ</h4><p>አጭር ፎርም ይሙሉ።</p></div>
+        <div class="step"><b>02</b><h4>ግብዎን ይወስኑ</h4><p>ከአሰልጣኙ ጋር አጭር ውይይት።</p></div>
+        <div class="step"><b>03</b><h4>ይማሩ</h4><p>ስልጠና እና ላይቭ ክፍለ ጊዜዎች።</p></div>
+        <div class="step"><b>04</b><h4>ውጤት ይመልከቱ</h4><p>ሂደትዎ በየሳምንቱ ይገመገማል።</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="fit rv">
+    <div><h4>ለማን ነው</h4><ul><li>ከዜሮ መጀመር የሚፈልጉ ጀማሪዎች</li><li>ለውድድር ወይም ለፎቶ ሺፕ የሚዘጋጁ</li><li>በራስ መተማመንን መገንባት የሚፈልጉ</li><li>ኦንላይን እና ላይቭ መማር የሚወዱ</li></ul></div>
+    <div class="no"><h4>ለማን አይደለም</h4><ul class="no"><li>በአንድ ሳምንት ተአምር የሚጠብቁ</li><li>የሚመከረውን እቅድ መከተል የማይፈልጉ</li><li>ህክምና ክትትል የሚያስፈልገው ሁኔታ ያለ ዶክተር ፈቃድ</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec t-black" id="results"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">ጋለሪ</span><h2>ስልጠና እና ስራ</h2></div><p class="lead">የስልጠና ድባብ እና የሞዴሊንግ ስራዎች ምሳሌ።</p></div>
+  <div class="gal rv" id="dagi-gallery-grid">
+    <figure><img src="https://images.unsplash.com/photo-1768818565983-29d3f4d76869?auto=format&fit=crop&w=900&q=80" alt="ሞዴል በስቱዲዮ" loading="lazy" onerror="this.remove()"><figcaption>Studio</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=900&q=80" alt="ዳምቤል የያዘ ሰው" loading="lazy" onerror="this.remove()"><figcaption>Strength</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1527203561188-dae1bc1a417f?auto=format&fit=crop&w=900&q=80" alt="የፋሽን ፖርትሬት" loading="lazy" onerror="this.remove()"><figcaption>Portrait</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1554881070-74595ca2b74c?auto=format&fit=crop&w=1400&q=80" alt="የራንዌይ ትርኢት" loading="lazy" onerror="this.remove()"><figcaption>Runway</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1772450014622-1c209d012c2e?auto=format&fit=crop&w=900&q=80" alt="ሴት ባርቤል ስታነሳ" loading="lazy" onerror="this.remove()"><figcaption>Heavy lifting</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1728476028122-b3992eca9164?auto=format&fit=crop&w=900&q=80" alt="የፋሽን ፎቶ ሺፕ" loading="lazy" onerror="this.remove()"><figcaption>Photoshoot</figcaption></figure>
+  </div>
+  <p class="gnote">ፎቶዎቹ ለምሳሌ የተመረጡ የስቶክ ፎቶዎች ናቸው። የዳጊ ተማሪዎች ውጤት (በፊት/በኋላ) እና እውነተኛ ስራዎች በተማሪዎች ፈቃድ ይተካሉ።</p>
+</div></section>
+
+<section class="sec t-low" id="pricing"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">ዋጋ</span><h2>ጥቅሎች</h2></div><p class="lead">ለምሳሌ የተዘጋጁ ዋጋዎች — እውነተኛ ዋጋ በአሰልጣኙ ይወሰናል።</p></div>
+  <div class="plans">
+    <div class="plan rv"><h3>ነፃ ቅድመ እይታ</h3><div class="p">0 <small>ብር</small></div><ul><li>የእያንዳንዱ ስልጠና ናሙና ትምህርት</li><li>ነፃ የመግቢያ መመሪያ</li></ul><a class="btn line" href="#courses">ይመልከቱ</a></div>
+    <div class="plan rv"><h3>ስልጠና</h3><div class="p">2,500 <small>ብር / ስልጠና</small></div><ul><li>ሁሉም ቪዲዮ ትምህርቶች</li><li>የስልጠና / የልምምድ እቅድ</li><li>የህይወት ዘመን መዳረሻ</li></ul><a class="btn line" href="#courses">ስልጠና ይምረጡ</a></div>
+    <div class="plan hot rv"><span class="badge">ተመራጭ</span><h3>ላይቭ ፓስ</h3><div class="p">1,800 <small>ብር / ወር</small></div><ul><li>ሁሉም ሳምንታዊ ላይቭ ክፍለ ጊዜዎች</li><li>የቀረጻ ማህደር</li><li>የቡድን ውይይት (Telegram)</li><li>በዓመት ሲከፍሉ ቅናሽ</li></ul><a class="btn" href="#apply">ያመልክቱ</a></div>
+    <div class="plan rv"><h3>VIP 1:1 ኮቺንግ</h3><div class="p">8,000 <small>ብር / ወር</small></div><ul><li>የግል የስልጠና እና የአመጋገብ እቅድ</li><li>ሳምንታዊ ቪዲዮ ግምገማ</li><li>ቀጥታ መልእክት ከአሰልጣኙ ጋር</li></ul><a class="btn line" href="#apply">ያመልክቱ</a></div>
+  </div>
+  <p class="sample">* ዋጋዎች ምሳሌ ናቸው። ክፍያ በ Telebirr ወይም በባንክ ዝውውር እንዲሆን ማዘጋጀት ይቻላል።</p>
+</div></section>
+
+<section class="sec t-black" id="voices"><div class="wrap">
+  <div class="head rv"><div><span class="eyebrow">የተማሪዎች አስተያየት</span><h2>ምን ይላሉ</h2></div><p class="lead">ከታች ያሉት ናሙና ጽሑፎች ናቸው — በእውነተኛ ተማሪዎች አስተያየት ይተካሉ።</p></div>
+  <div class="voices">
+    <div class="voice rv"><div class="stars">★★★★★</div><q>«የእውነተኛ ተማሪ አስተያየት እዚህ ይገባል — ስለ ስልጠናው፣ ስለ ውጤቱ እና ስለ አሰልጣኙ።»</q><b>የተማሪ ስም</b><small>ቦዲ ቢውልዲንግ · ናሙና</small></div>
+    <div class="voice rv"><div class="stars">★★★★★</div><q>«የእውነተኛ ተማሪ አስተያየት እዚህ ይገባል — ስለ ራንዌይ እና ፖዚንግ ስልጠና።»</q><b>የተማሪ ስም</b><small>ሞዴሊንግ · ናሙና</small></div>
+    <div class="voice rv"><div class="stars">★★★★★</div><q>«የእውነተኛ ተማሪ አስተያየት እዚህ ይገባል — ስለ ላይቭ ክፍለ ጊዜዎች።»</q><b>የተማሪ ስም</b><small>ላይቭ ፓስ · ናሙና</small></div>
+  </div>
+</div></section>
+
+<section class="sec t-low" id="faq"><div class="wrap">
+  <div class="faq">
+    <div class="rv"><span class="eyebrow">ጥያቄዎች</span><h2>በተደጋጋሚ የሚጠየቁ</h2>
+      <details open><summary>ጀማሪ ነኝ፤ መጀመር እችላለሁ?</summary><p>አዎ። ኮርሶቹ ከዜሮ ይጀምራሉ፤ ደረጃውን በማመልከቻው ላይ ይግለጹ።</p></details>
+      <details><summary>ላይቭ ክፍለ ጊዜዎች እንዴት ይካሄዳሉ?</summary><p>በኦንላይን (ለምሳሌ Zoom ወይም Telegram) በቀጥታ ይካሄዳሉ፤ ቅጂው ለላይቭ ፓስ አባላት ይቀመጣል።</p></details>
+      <details><summary>ክፍያ እንዴት ነው?</summary><p>በ Telebirr ወይም በባንክ ዝውውር። ደረሰኝ ከተረጋገጠ በኋላ መዳረሻ ይሰጣል።</p></details>
+      <details><summary>ጂም ከሌለኝ?</summary><p>የቤት ውስጥ የልምምድ አማራጮች በኮርሱ ውስጥ ተካትተዋል።</p></details>
+      <details><summary>የሞዴሊንግ ስራ እንደማገኝ ዋስትና አለ?</summary><p>ስልጠና እና ፖርትፎሊዮ ዝግጅት ይሰጣል፤ ስራ ማግኘት በገበያው እና በእርስዎ ጥረት ይወሰናል።</p></details>
+    </div>
+    <form class="form rv" id="apply" onsubmit="return false"><h3 style="font-size:24px;text-transform:uppercase">ለስልጠና ያመልክቱ</h3>
+      <div class="g2"><label>ሙሉ ስም<input required name="n" placeholder="ስምዎን ያስገቡ"></label><label>ስልክ<input required name="p" type="tel" placeholder="+251..."></label></div>
+      <div class="g2"><label>ዘርፍ<select name="t"><option>ሞዴሊንግ</option><option>ቦዲ ቢውልዲንግ</option><option>ሁለቱም</option></select></label><label>ደረጃ<select name="l"><option>ጀማሪ</option><option>መካከለኛ</option><option>ከፍተኛ</option></select></label></div>
+      <label>ግብዎ<select name="g"><option>ጡንቻ መገንባት</option><option>ክብደት መቀነስ</option><option>ራንዌይ እና ፖዚንግ</option><option>ፖርትፎሊዮ</option><option>የውድድር ዝግጅት</option></select></label>
+      <label>መልእክት (አማራጭ)<textarea name="m" rows="3" placeholder="ስለ ራስዎ ጥቂት ይንገሩን"></textarea></label>
+      <button class="btn" type="submit" id="applyBtn">ማመልከቻ ላክ</button><p class="fnote" id="applyFeedback" role="status">ማመልከቻ ለመላክ በተማሪ መለያዎ ይግቡ።</p></form>
+  </div>
+</div></section>
+</main>
+
+<footer class="t-black"><div class="wrap">
+  <div class="fg">
+    <div><a class="logo" href="#top"><img src="/icons/icon-512.png" alt="DAGI logo"><span><b>DAG<i>I</i></b><small>MODELING &amp; BODY BUILDING</small></span></a><p style="color:#b9b9c4;font-size:13.5px;margin-top:14px;max-width:320px">የቦዲ ቢውልዲንግ እና የሞዴሊንግ ስልጠናዎች እና ላይቭ ስልጠናዎች።</p></div>
+    <div><h5>አገናኞች</h5><a href="/login">የተማሪ መግቢያ</a><a href="#courses">ስልጠናዎች</a><a href="#live">ላይቭ</a><a href="#pricing">ዋጋ</a><a href="#apply">ያመልክቱ</a></div>
+    <div><h5>ዘርፎች</h5><a href="#tracks">ሞዴሊንግ</a><a href="#tracks">ቦዲ ቢውልዲንግ</a><a href="#coach">አሰልጣኙ</a></div>
+    <div><h5>ያግኙን</h5><span class="x">ስልክ: ይረጋገጣል</span><span class="x">ቴሌግራም / ኢንስታግራም / ቲክቶክ: ይረጋገጣል</span><span class="x">Addis Ababa, Ethiopia</span></div>
+  </div>
+  <div class="copy">© 2026 Dagi Modeling &amp; Body Building · ይህ የዴሞ ዲዛይን ነው። ፎቶዎች ከ Unsplash እና ቪዲዮዎች ከ Pexels እና Mixkit (ነፃ ፍቃድ) የተወሰዱ ምሳሌዎች ናቸው፤ የዳጊ ወይም የተማሪዎቹ አይደሉም። ዋጋዎች፣ አስተያየቶች እና የአሰልጣኙ መረጃ ምሳሌ ናቸው።</div>
+</div></footer>
+
+<div class="sticky t-black"><a class="btn" href="#apply">ያመልክቱ</a><a class="btn line" href="#live">ላይቭ</a></div>
+
+<div class="modal" id="vm"><div class="mbox"><button class="mx" data-x aria-label="ዝጋ">×</button><h3 id="vt"></h3><video id="vp" controls playsinline preload="none"></video></div></div>
+<div class="modal" id="bm"><div class="mbox sm"><button class="mx" data-x aria-label="ዝጋ">×</button><h3 id="bt">ቦታ ይያዙ</h3><form class="form" id="bf" onsubmit="return false"><label>ሙሉ ስም<input required placeholder="ስምዎን ያስገቡ"></label><label>ስልክ<input required type="tel" placeholder="+251..."></label><button class="btn" type="submit">ቦታ ያዝ</button><p class="fnote">ይህ የዴሞ ፎርም ነው።</p></form></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const IMG=(id,w=900)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+const MV={portfolio:"/media/portfolio-modeling-business.mp4",runway:"/media/runway-walk-and-posture.mp4",posing:"/media/posing-and-camera.mp4",beginners:"/media/bodybuilding-for-beginners.mp4",pro:"/media/muscle-building-pro.mp4",women:"/media/women-strength-and-shape.mp4"};
+const COURSES=[
+ {t:"md",lv:"ጀማሪ",n:"ራንዌይ ዎክ እና አቋም",d:"የእርምጃ ቴክኒክ፣ መዞር፣ ሪትም እና በመድረክ ላይ መተማመን።",w:"6 ሳምንት",l:"18 ትምህርት",p:2500,img:"1554881070-74595ca2b74c",v:"runway",slug:"runway-walk"},
+ {t:"md",lv:"መካከለኛ",n:"ፖዚንግ እና ካሜራ",d:"ለፎቶ እና ለቪዲዮ የፊት እና የሰውነት አቀማመጥ።",w:"6 ሳምንት",l:"20 ትምህርት",p:2800,img:"1728476028122-b3992eca9164",v:"posing",slug:"posing-camera"},
+ {t:"md",lv:"ሁሉም",n:"ፖርትፎሊዮ እና የሞዴሊንግ ቢዝነስ",d:"ፎቶ ሺፕ ዝግጅት፣ ፖርትፎሊዮ፣ ኤጀንሲ እና ስራ ማግኘት።",w:"4 ሳምንት",l:"14 ትምህርት",p:3000,img:"1768818565983-29d3f4d76869",v:"portfolio",slug:"portfolio-modeling"},
+ {t:"bb",lv:"ጀማሪ",n:"ቦዲ ቢውልዲንግ ለጀማሪዎች",d:"ከዜሮ ወደ ጥንካሬ — ትክክለኛ ቴክኒክ እና የ8 ሳምንት እቅድ።",w:"8 ሳምንት",l:"24 ትምህርት",p:2500,img:"1758875570185-eaed16371474",v:"beginners",slug:"bodybuilding-beginners"},
+ {t:"bb",lv:"መካከለኛ",n:"ጡንቻ ግንባታ ፕሮ",d:"ሃይፐርትሮፊ ስልጠና፣ ስፕሊት እና የአመጋገብ እቅድ።",w:"12 ሳምንት",l:"36 ትምህርት",p:3500,img:"1581009146145-b5ef050c2e1e",v:"pro",slug:"muscle-building-pro"},
+ {t:"bb",lv:"ሁሉም",n:"ሴቶች — ጥንካሬ እና ቅርጽ",d:"ለሴቶች የተዘጋጀ የክብደት ስልጠና እና የአመጋገብ መመሪያ።",w:"8 ሳምንት",l:"22 ትምህርት",p:2500,img:"1772450014622-1c209d012c2e",v:"women",slug:"women-strength"}
+];
+const money=n=>new Intl.NumberFormat("en-US").format(n);
+function renderCourses(f){$("#cgrid").innerHTML=COURSES.filter(c=>f==="all"||c.t===f).map(c=>`<article class="course rv in"><div class="cimg"><img src="${IMG(c.img)}" alt="${esc(c.n)}" loading="lazy" onerror="this.remove()"><span class="lvl">${esc(c.lv)}</span><button class="play" data-v="${c.v}" data-t="${esc(c.n)}"><i>▶</i>ነፃ ቅድመ እይታ</button></div><div class="cbody"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p><div class="cmeta"><span>⏱ ${c.w}</span><span>🎬 ${c.l}</span></div><div class="cfoot"><div class="price">${money(c.p)} ብር<small>ናሙና ዋጋ</small></div><a class="btn sm" href="/checkout?course=${encodeURIComponent(c.slug)}">ስልጠናውን ይግዙ</a></div></div></article>`).join("")}
+renderCourses("all");
+/* Render the live, published Supabase trainings on the public Home page. */
+fetch("/api/public-courses",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(payload=>{
+ const rows=payload?.courses;if(!Array.isArray(rows)||!rows.length)return;
+ const grid=$("#cgrid");if(!grid)return;
+ grid.innerHTML=rows.map(c=>{
+  const track=(c.category==="bodybuilding"?"bb":"md");
+  const fallback=COURSES.find(x=>x.n===c.title);
+  const thumbUrl=c.thumbnail_url||(fallback?IMG(fallback.img):"");
+  const previewUrl=c.preview_url||(fallback?MV[fallback.v]:null);
+  const thumb=thumbUrl
+   ? `<img src="${esc(thumbUrl)}" alt="${esc(c.title)}" loading="lazy">`
+   : `<div style="height:100%;display:grid;place-items:center;color:#d8bd68;font:700 26px var(--fd)">DAGI</div>`;
+  const preview=previewUrl
+   ? `<video controls playsinline preload="none" poster="${esc(thumbUrl)}" src="${esc(previewUrl)}" aria-label="${esc(c.title)} — ነፃ ቅድመ እይታ"></video>`
+   : "";
+  return `<article class="course rv in" data-db-course="${esc(c.id)}" data-db-track="${track}"><div class="cimg">${preview||thumb}<span class="lvl">PUBLISHED</span>${previewUrl?'<span class="lvl" style="top:auto;bottom:12px;left:12px;right:auto">ነፃ ቅድመ እይታ</span>':""}</div><div class="cbody"><h3>${esc(c.title)}</h3><p>${esc(c.description||"")}</p><div class="cfoot"><div class="price">${money(c.price_etb)} ብር</div><a class="btn sm" href="/checkout?course=${encodeURIComponent(c.id)}">ስልጠናውን ይግዙ</a></div></div></article>`;
+ }).join("");
+}).catch(()=>{});
+fetch("/api/public-gallery",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(payload=>{
+ const rows=payload?.photos;if(!Array.isArray(rows)||!rows.length)return;
+ const grid=$("#dagi-gallery-grid");if(!grid)return;
+ grid.innerHTML=rows.map((photo,i)=>`<figure><img src="${esc(photo.image_url)}" alt="${esc(photo.title||"Dagi Gallery")}" loading="lazy"><figcaption>${esc(photo.title||"Dagi")}</figcaption></figure>`).join("");
+}).catch(()=>{});
+$("#ctabs").onclick=e=>{const b=e.target.closest("[data-f]");if(!b)return;$$("#ctabs .chip").forEach(x=>x.classList.toggle("on",x===b));const dbCards=$$("#cgrid [data-db-course]");if(dbCards.length){dbCards.forEach(card=>card.hidden=b.dataset.f!=="all"&&card.dataset.dbTrack!==b.dataset.f)}else renderCourses(b.dataset.f)};
+$$("[data-track]").forEach(a=>a.onclick=()=>{const f=a.dataset.track;$$("#ctabs .chip").forEach(x=>x.classList.toggle("on",x.dataset.f===f));const dbCards=$$("#cgrid [data-db-course]");if(dbCards.length)dbCards.forEach(card=>card.hidden=f!=="all"&&card.dataset.dbTrack!==f);else renderCourses(f)});
+
+/* live schedule (EAT = UTC+3), dow: 0=Sun */
+const SESS=[{dow:1,h:19,m:0,t:"bb",n:"የላይኛው አካል — ላይቭ ስልጠና",s:12},{dow:2,h:19,m:0,t:"md",n:"ራንዌይ ዎክ ልምምድ",s:9},{dow:3,h:19,m:0,t:"bb",n:"አመጋገብ ጥያቄና መልስ",s:20},{dow:4,h:19,m:0,t:"md",n:"ፖዚንግ እና ካሜራ",s:8},{dow:6,h:10,m:0,t:"bb",n:"የእግር ቀን — ላይቭ",s:14},{dow:6,h:16,m:0,t:"md",n:"ፖርትፎሊዮ ግምገማ",s:6}];
+const DN=["እሑድ","ሰኞ","ማክሰኞ","ረቡዕ","ሐሙስ","ዓርብ","ቅዳሜ"];
+const pad=n=>String(n).padStart(2,"0");
+function nextAt(s){const now=new Date(),eat=new Date(now.getTime()+3*3600e3);let d=(s.dow-eat.getUTCDay()+7)%7;const t=Date.UTC(eat.getUTCFullYear(),eat.getUTCMonth(),eat.getUTCDate()+d,s.h-3,s.m);return t<=now.getTime()?t+7*864e5:t}
+function renderSched(f){$("#sched").innerHTML=SESS.filter(s=>f==="all"||s.t===f).map(s=>`<div class="sess"><div class="d"><b>${pad(s.h)}:${pad(s.m)}</b><span>${DN[s.dow]}</span></div><div><h4><span class="tag ${s.t}">${s.t==="bb"?"BB":"MODEL"}</span>${esc(s.n)}</h4><p>ቀሪ ${s.s} ቦታ · EAT · ኦንላይን</p></div><button class="btn sm" data-book="${esc(s.n)}">ቦታ ይያዙ</button></div>`).join("")}
+renderSched("all");
+$$("[data-lf]").forEach(b=>b.onclick=()=>{$$("[data-lf]").forEach(x=>x.classList.toggle("on",x===b));renderSched(b.dataset.lf)});
+let nx=null;
+function tick(){const n=SESS.map(s=>({s,t:nextAt(s)})).sort((a,b)=>a.t-b.t)[0];nx=n;let r=Math.max(0,n.t-Date.now())/1000|0;
+ $("#nxTitle").textContent=n.s.n;$("#nxWhen").textContent=DN[n.s.dow]+" · "+pad(n.s.h)+":"+pad(n.s.m)+" EAT";
+ $("#cdD").textContent=pad(r/86400|0);$("#cdH").textContent=pad(r%86400/3600|0);$("#cdM").textContent=pad(r%3600/60|0);$("#cdS").textContent=pad(r%60)}
+tick();setInterval(tick,1000);
+
+/* modals */
+const vp=$("#vp");
+function closeM(){$$(".modal").forEach(m=>m.classList.remove("show"));vp.pause()}
+document.addEventListener("click",e=>{
+ const p=e.target.closest(".play");if(p){$("#vt").textContent=p.dataset.t;vp.src=MV[p.dataset.v];vp.currentTime=0;$("#vm").classList.add("show");vp.play().catch(()=>{});return}
+ const b=e.target.closest("[data-book]");if(b){window.location.href="/dashboard#live";return}
+ if(e.target.closest("[data-x]")||e.target.classList.contains("modal"))closeM()});
+$("#nxBook").onclick=()=>{window.location.href="/dashboard#live"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM()});
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("show"),2800)}
+$("#bf").onsubmit=e=>{e.preventDefault();window.location.href="/dashboard#live"};
+$("#apply").onsubmit=async e=>{
+ e.preventDefault();
+ const form=e.target,btn=$("#applyBtn"),feedback=$("#applyFeedback");
+ if(!form.reportValidity())return;
+ const fd=new FormData(form);
+ const payload={full_name:String(fd.get("n")||"").trim(),phone:String(fd.get("p")||"").trim(),track:String(fd.get("t")||"").trim(),message:String(fd.get("m")||"").trim()};
+ btn.disabled=true;btn.textContent="በመላክ ላይ...";feedback.textContent="ማመልከቻው በመላክ ላይ ነው...";
+ try{
+  const response=await fetch("/api/applications",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+  const result=await response.json();
+  if(!response.ok)throw new Error(result.error||"ማመልከቻው አልተላከም።");
+  form.reset();feedback.textContent="✓ ማመልከቻዎ በትክክል ተልኳል።";toast("✓ ማመልከቻዎ ተልኳል");
+ }catch(err){
+  const msg=err instanceof Error?err.message:"የማመልከቻ ስህተት።";
+  feedback.textContent=msg;
+  if(msg.toLowerCase().includes("login")||msg.includes("ይግቡ")){feedback.textContent="ማመልከቻ ለመላክ መጀመሪያ ይግቡ።";toast("እባክዎ በተማሪ መለያ ይግቡ");}
+ }finally{btn.disabled=false;btn.textContent="ማመልከቻ ላክ";}
+};
+
+/* nav, hero video, reveal */
+$("#burger").onclick=()=>{const o=$("#mn").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)};
+$$("#mn a").forEach(a=>a.onclick=()=>$("#mn").classList.remove("open"));
+const hv=$("#heroVid"),vc=$("#vctl");
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){hv.pause();vc.textContent="▶"}
+vc.onclick=()=>{if(hv.paused){hv.play();vc.textContent="❚❚"}else{hv.pause();vc.textContent="▶"}};
+/* Keep the original runway hero clip only; do not switch to the pink-background fallback. */
+hv.src="https://videos.pexels.com/video-files/9511845/9511845-uhd_2732_1440_25fps.mp4";
+hv.onerror=()=>{hv.remove();vc.remove()};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
+$$(".rv").forEach(el=>io.observe(el));
+
+/* Publicly approved student voices and Admin-managed Dagi profile content. */
+fetch("/api/site-content",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(data=>{
+ if(!data)return;
+ const bio=data.content?.coach_bio||"";
+ const exp=data.content?.coach_experience||"";
+ const coach=document.querySelector("#coach .coach .rv p.lead");
+ if(coach&&bio)coach.textContent=bio;
+ if(coach&&exp){const extra=document.createElement("p");extra.className="lead";extra.textContent=exp;coach.after(extra);}
+ const voiceWrap=document.querySelector("#voices .voices");
+ if(voiceWrap&&Array.isArray(data.feedback)&&data.feedback.length){
+  voiceWrap.innerHTML=data.feedback.map(f=>`<div class="voice"><div class="stars">${"★".repeat(Math.max(1,Math.min(5,Number(f.rating)||5)))}</div><q>${esc(f.body)}</q><b>${esc(f.profiles?.full_name||"የDagi ተማሪ")}</b><small>የተማሪ አስተያየት</small></div>`).join("");
+  const note=document.querySelector("#voices .head .lead");if(note)note.textContent="በተማሪዎች የተሰጡና በAdmin የጸደቁ አስተያየቶች።";
+ }
+ if(Array.isArray(data.sessions)&&data.sessions.length){
+  const sched=document.querySelector("#sched");
+  if(sched){sched.innerHTML=data.sessions.map(s=>{const d=new Date(s.starts_at);const track=String(s.track||"").toLowerCase();const cls=(track.includes("body")||track.includes("ቦዲ"))?"bb":"md";const label=cls==="bb"?"ቦዲ ቢውልዲንግ":"ሞዴሊንግ";return `<div class="sess"><div class="d"><b>${d.toLocaleTimeString("am-ET",{hour:"2-digit",minute:"2-digit"})}</b><span>${d.toLocaleDateString("am-ET",{month:"short",day:"numeric"})}</span></div><div><h4><span class="tag ${cls}">${label}</span>${esc(s.title)}</h4><p>${Number(s.price_etb)===0?"ነፃ ቦታ ማስያዝ":Number(s.price_etb).toLocaleString("en-US")+" ብር · "+s.capacity+" ቦታ"} · EAT</p></div><button class="btn sm" data-book="${esc(s.title)}">ቦታ ይያዙ</button></div>`}).join("");}
+  const liveTabs=document.querySelectorAll("[data-lf]");liveTabs.forEach(b=>b.onclick=()=>{liveTabs.forEach(x=>x.classList.toggle("on",x===b));const sched=document.querySelector("#sched");const f=b.dataset.lf;sched.querySelectorAll(".sess").forEach((el,i)=>{const s=data.sessions[i];const cls=(String(s?.track||"").toLowerCase().includes("body")||String(s?.track||"").includes("ቦዲ"))?"bb":"md";el.style.display=f==="all"||(f==="bb"&&cls==="bb")||(f==="md"&&cls==="md")?"grid":"none";});});
+ }
+ if(Array.isArray(data.credentials)&&data.credentials.length){
+  const target=document.querySelector("#coach .coach");
+  if(target){const section=document.createElement("div");section.className="coach-credentials";section.innerHTML="<h3>ማስረጃዎችና ሰርተፊኬቶች</h3>"+data.credentials.filter(c=>c.url).map(c=>`<p><a class="text-link" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}${c.issuer?" — "+esc(c.issuer):""}</a></p>`).join("");target.append(section);}
+ }
+}).catch(()=>{});
+</script>
+</body>
+</html>
