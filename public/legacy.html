@@ -343,18 +343,22 @@ renderCourses("all");
 fetch("/api/public-courses",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(payload=>{
  const rows=payload?.courses;if(!Array.isArray(rows)||!rows.length)return;
  const grid=$("#cgrid");if(!grid)return;
+ const fallbackIndex={md:0,bb:0};
  grid.innerHTML=rows.map(c=>{
   const track=(c.category==="bodybuilding"?"bb":"md");
-  const fallback=COURSES.find(x=>x.n===c.title);
+  // Match the existing six public/media previews by their established display order,
+  // not by exact Amharic title text (which can vary in the database).
+  const fallback=COURSES.filter(x=>x.t===track)[fallbackIndex[track]++]||null;
   const thumbUrl=c.thumbnail_url||(fallback?IMG(fallback.img):"");
+  // An uploaded Supabase preview takes priority; otherwise use the original public/media file.
   const previewUrl=c.preview_url||(fallback?MV[fallback.v]:null);
   const thumb=thumbUrl
    ? `<img src="${esc(thumbUrl)}" alt="${esc(c.title)}" loading="lazy">`
    : `<div style="height:100%;display:grid;place-items:center;color:#d8bd68;font:700 26px var(--fd)">DAGI</div>`;
-  const preview=previewUrl
-   ? `<video controls playsinline preload="none" poster="${esc(thumbUrl)}" src="${esc(previewUrl)}" aria-label="${esc(c.title)} — ነፃ ቅድመ እይታ"></video>`
+  const previewButton=previewUrl
+   ? `<button class="play" type="button" data-preview-url="${esc(previewUrl)}" data-t="${esc(c.title)}"><i>▶</i>ነፃ ቅድመ እይታ</button>`
    : "";
-  return `<article class="course rv in" data-db-course="${esc(c.id)}" data-db-track="${track}"><div class="cimg">${preview||thumb}<span class="lvl">PUBLISHED</span>${previewUrl?'<span class="lvl" style="top:auto;bottom:12px;left:12px;right:auto">ነፃ ቅድመ እይታ</span>':""}</div><div class="cbody"><h3>${esc(c.title)}</h3><p>${esc(c.description||"")}</p><div class="cfoot"><div class="price">${money(c.price_etb)} ብር</div><a class="btn sm" href="/checkout?course=${encodeURIComponent(c.id)}">ስልጠናውን ይግዙ</a></div></div></article>`;
+  return `<article class="course rv in" data-db-course="${esc(c.id)}" data-db-track="${track}"><div class="cimg">${thumb}<span class="lvl">PUBLISHED</span>${previewButton}</div><div class="cbody"><h3>${esc(c.title)}</h3><p>${esc(c.description||"")}</p><div class="cfoot"><div class="price">${money(c.price_etb)} ብር</div><a class="btn sm" href="/checkout?course=${encodeURIComponent(c.id)}">ስልጠናውን ይግዙ</a></div></div></article>`;
  }).join("");
 }).catch(()=>{});
 fetch("/api/public-gallery",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(payload=>{
@@ -383,7 +387,7 @@ tick();setInterval(tick,1000);
 const vp=$("#vp");
 function closeM(){$$(".modal").forEach(m=>m.classList.remove("show"));vp.pause()}
 document.addEventListener("click",e=>{
- const p=e.target.closest(".play");if(p){$("#vt").textContent=p.dataset.t;vp.src=MV[p.dataset.v];vp.currentTime=0;$("#vm").classList.add("show");vp.play().catch(()=>{});return}
+ const p=e.target.closest(".play");if(p){$("#vt").textContent=p.dataset.t;vp.src=p.dataset.previewUrl||MV[p.dataset.v];vp.currentTime=0;$("#vm").classList.add("show");vp.play().catch(()=>{});return}
  const b=e.target.closest("[data-book]");if(b){window.location.href="/dashboard#live";return}
  if(e.target.closest("[data-x]")||e.target.classList.contains("modal"))closeM()});
 $("#nxBook").onclick=()=>{window.location.href="/dashboard#live"};
