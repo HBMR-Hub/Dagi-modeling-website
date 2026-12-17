@@ -6,7 +6,8 @@ export default function RegisterPage(){
  const [name,setName]=useState("");const [email,setEmail]=useState("");const [phone,setPhone]=useState("");const [password,setPassword]=useState("");
  const [busy,setBusy]=useState(false);const [message,setMessage]=useState("");const [error,setError]=useState("");
  async function submit(e:React.FormEvent<HTMLFormElement>){e.preventDefault();setBusy(true);setError("");setMessage("");
-  try{const supabase=createClient();const {data,error}=await supabase.auth.signUp({email,password,options:{data:{full_name:name,phone}}});
+  try{const supabase=createClient();const emailRedirectTo = `${window.location.origin}/auth/callback?next=%2Fdashboard`;
+   const {data,error}=await supabase.auth.signUp({email,password,options:{data:{full_name:name,phone},emailRedirectTo}});
    if(error)throw error;
    if(data.session)window.location.href="/dashboard";else setMessage("መለያዎ ተፈጥሯል። ኢሜይልዎን በመክፈት ምዝገባውን ያረጋግጡ፤ ከዚያ ይግቡ።");
   }catch(err){setError(err instanceof Error?err.message:"ምዝገባው አልተሳካም።");}finally{setBusy(false);}
